@@ -2,17 +2,17 @@
 
 Summer 2027 real estate internships still open: brokerage, investment sales, development, land, asset management and property operations at investors, REITs, developers and brokers.
 
-**How to open a role**
+**74 jobs on this list are free to open. No account needed.** Click a title, then Apply on its page takes you to the original posting.
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 2 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-trial), card needed, then $17 a month.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level), [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+**2 newer ones are open to members now.** They were posted in the last 3 days, and their employers are hidden here until the date shown. [See the newest titles](#new-in-the-last-3-days-2) or [the matching page on BellAveGo](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-new). Membership is a 7-day trial, card needed, then $17 a month.
 
 **98 open postings from 31 employers on our board** (76 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.search)
 
 **Employers with the most open roles:** JLL (15), PulteGroup (11), Bellwether Enterprise (5), BioMed Realty (5), Brookfield Properties (4), Hudson Pacific Properties (3). 53 postings state pay and 27 state a closing date.
 
 Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
 ## Closing soonest
 
@@ -108,9 +108,11 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Lennar](https://www.bellavego.com/firms/lennar/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.firm) | [Land Acquisition Intern](https://www.bellavego.com/jobs/lennar-land-acquisition-intern-c8f9eb3?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.role) | See posting |  | Sep 11 | [Apply](https://www.bellavego.com/jobs/lennar-land-acquisition-intern-c8f9eb3?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.apply) |
 | [Lennar](https://www.bellavego.com/firms/lennar/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.firm) | [Land Development Intern](https://www.bellavego.com/jobs/lennar-land-development-intern-d71f666?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.role) | See posting |  | Sep 11 | [Apply](https://www.bellavego.com/jobs/lennar-land-development-intern-d71f666?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.apply) |
 
+**2 newer jobs** open to everyone within 3 days. Members can apply now: [see them](#new-in-the-last-3-days-2).
+
 ## New in the last 3 days (2)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **Free trial** in a row starts with that role: 7 days, card needed, then $17 a month. Cancel before day 7 and you pay nothing.
 
 | Role | Location | Link |
 |---|---|---|
@@ -129,12 +131,13 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.trial). 7-day trial, card needed, then $17 a month; cancel before day 7 and you pay nothing.
 
 ## Related lists
 
 - [Summer 2027 Investment Banking Internships](../../../summer-2027-investment-banking-internships)
 - [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](../../../summer-2027-private-equity-internships)
+- [Summer 2027 Finance Internships in New York City](../../../summer-2027-finance-internships-nyc)
 - [Summer 2027 Finance Internships and Law Internships](../../../summer-2027-internships-finance-law)
 - [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
 - [Summer 2028 Finance Internships](../../../summer-2028-finance-internships)
@@ -144,7 +147,6 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
 - [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
 - [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
-- [Quant Internships and New Grad Jobs 2027](../../../quant-internships-new-grad-2027)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
