@@ -2,13 +2,13 @@
 
 Summer 2027 real estate internships still open: brokerage, investment sales, development, land, asset management and property operations at investors, REITs, developers and brokers.
 
-**78 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 27, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-search).
+**78 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-search).
 
 Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closing in the next 14 days (6 jobs)**
 
-- **Jan 8** · [Internship - Asset Management & Investments, Cambridge (Summer 2027)](https://www.bellavego.com/jobs/biomed-realty-internship-asset-management-investments-cambridge-summer-2027-257cdc2?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-closing) · BioMed Realty · Cambridge, MA · 4 more in the tables below
+- **Jan 8** · [Internship - Asset Management & Investments, Cambridge (Summer 2027)](https://www.bellavego.com/jobs/biomed-realty-internship-asset-management-investments-cambridge-summer-2027-257cdc2?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-closing) · BioMed Realty · Cambridge, MA · [4 more at BioMed Realty](https://www.bellavego.com/firms/biomed-realty/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.closing-more)
 - **Jan 9** · [Brokerage Summer 2027 Internship - Houston, TX](https://www.bellavego.com/jobs/jll-brokerage-summer-2027-internship-houston-tx-1dd6e8d?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-closing) · JLL · Houston, TX
 - [More closing dates](#more-closing-dates)
 
