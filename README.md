@@ -6,6 +6,8 @@ Summer 2027 real estate internships still open: brokerage, investment sales, dev
 
 **81 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [More closing dates](#more-closing-dates)
 
 **Closing in the next 14 days (7 jobs)**
@@ -23,7 +25,7 @@ Jump to: [More closing dates](#more-closing-dates)
 - [Originations Intern (Summer 2027)](https://www.bellavego.com/jobs/lincoln-avenue-communities-originations-intern-summer-2027-db4dbd5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Lincoln Avenue Communities · Santa Monica, CA · posted Dec 21
 - [Real Estate Investment Intern](https://www.bellavego.com/jobs/outpost-real-estate-investment-intern-7f12ee0?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Outpost · Austin, TX · posted Dec 21
 
-**Every job on this list is free today.** Members see the next ones 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-new). 7-day trial, card needed, then $17 a month.
+**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-new). Sign in with Google, no card.
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
@@ -148,22 +150,22 @@ Dates are the ones employers state in their own postings; most state none. [All 
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.trial). 7-day trial, card needed, then $17 a month; cancel before day 7 and you pay nothing.
+Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.trial). Free with a Google account, no card.
 
 ## Related lists
 
 - [Summer 2027 Investment Banking Internships](../../../summer-2027-investment-banking-internships)
 - [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](../../../summer-2027-private-equity-internships)
 - [Summer 2027 Finance Internships in New York City](../../../summer-2027-finance-internships-nyc)
+- [Summer 2027 Finance Internships in California](../../../summer-2027-finance-internships-california)
+- [Summer 2027 Finance Internships in Texas](../../../summer-2027-finance-internships-texas)
+- [Summer 2027 Finance Internships in Chicago](../../../summer-2027-finance-internships-chicago)
 - [Summer 2027 Finance Internships and Law Internships](../../../summer-2027-internships-finance-law)
 - [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
+- [Summer 2027 Legal Internships in California](../../../summer-2027-legal-internships-california)
 - [Summer 2028 Finance Internships](../../../summer-2028-finance-internships)
 - [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](../../../finance-new-grad-2027)
 - [Entry-Level Investment Banking Jobs](../../../entry-level-investment-banking-jobs)
-- [Summer 2028 Investment Banking Internships](../../../summer-2028-investment-banking-internships)
-- [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
-- [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
-- [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
