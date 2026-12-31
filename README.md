@@ -1,10 +1,10 @@
 # Summer 2027 Real Estate Internships
 
-**[Which real estate private equity internships are open now?](https://www.bellavego.com/answers/real-estate-private-equity-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.answer)** As of December 30, 2026, BellAveGo lists 23 internships on the investment side of real estate (acquisitions, investments and asset management), at 18 employers: 15 for summer 2027, 3 for summer 2028, 5 with no summer year that we found.
+**[Which real estate private equity internships are open now?](https://www.bellavego.com/answers/real-estate-private-equity-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.answer)** As of December 31, 2026, BellAveGo lists 24 internships on the investment side of real estate (acquisitions, investments and asset management), at 18 employers: 15 for summer 2027, 3 for summer 2028, 6 with no summer year that we found.
 
 Summer 2027 real estate internships still open: brokerage, investment sales, development, land, asset management and property operations at investors, REITs, developers and brokers.
 
-**81 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-search).
+**81 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-search).
 
 **Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
 
