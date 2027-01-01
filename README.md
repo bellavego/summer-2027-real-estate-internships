@@ -21,6 +21,8 @@ Summer 2027 commercial real estate internships and other real estate internships
 - **Jan 13** · [Multifamily Intern](https://www.bellavego.com/jobs/connecticut-housing-finance-authority-multifamily-intern-12fa631?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-closing) · Connecticut Housing Finance Authority · Rocky Hill, CT · $37K yearly rate
 - [More closing dates](#more-closing-dates)
 
+**Coming back to this list?** Bookmark it. [Put closing dates in your calendar](https://github.com/bellavego/finance-internship-deadlines-calendar). [Copy the spreadsheet tracker](https://github.com/bellavego/finance-internship-tracker).
+
 **Closest lists:** [Real Estate Internships and Entry-Level Jobs](https://github.com/bellavego/real-estate-internships-entry-level) · [Real Estate Finance Jobs](https://github.com/bellavego/real-estate-finance-jobs) · [Summer 2027 Finance Internships and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
@@ -136,7 +138,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 **Employers with the most open roles:** JLL (15), PulteGroup (11), Bellwether Enterprise (5), BioMed Realty (5), Brookfield Properties (4), Hudson Pacific Properties (3). 57 postings state pay and 28 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-real-estate-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-real-estate-internships/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -147,7 +149,9 @@ Dates are the ones employers state in their own postings; most state none. [All 
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.calendar) for Google, Apple or Outlook.
+- [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet for Excel and Google Sheets with the open programs filled in.
+- [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.answers).
 
 Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.trial). Free with a Google account, no card.
