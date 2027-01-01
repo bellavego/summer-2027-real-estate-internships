@@ -2,9 +2,17 @@
 
 Summer 2027 commercial real estate internships and other real estate internships still open: brokerage, investment sales, development, land, asset management and property operations at investors, REITs, developers and brokers.
 
-**81 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-search).
+**81 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-account).** Free account with Google, no card. You need it to apply.
+
+**Newest free jobs**
+
+- [Summer Analyst - Senior Housing Asset Management](https://www.bellavego.com/jobs/healthpeak-summer-analyst-senior-housing-asset-management-74abfc6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Healthpeak · Irvine, CA · $62K yearly rate · posted Dec 21
+- [Capital Markets Intern](https://www.bellavego.com/jobs/grubb-properties-capital-markets-intern-cd6e9ca?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Grubb Properties · Charlotte, NC · posted Dec 21
+- [Originations Intern (Summer 2027)](https://www.bellavego.com/jobs/lincoln-avenue-communities-originations-intern-summer-2027-db4dbd5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Lincoln Avenue Communities · Santa Monica, CA · $52K yearly rate · posted Dec 21
+- [Real Estate Investment Intern](https://www.bellavego.com/jobs/outpost-real-estate-investment-intern-7f12ee0?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Outpost · Austin, TX · $42K yearly rate · posted Dec 21
+- [Asset Management Intern (Summer 6/7/2027 - 8/13/2027)](https://www.bellavego.com/jobs/brookfield-properties-asset-management-intern-summer-6-7-2027-8-13-2027-8e6b69b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Brookfield Properties · Chicago, IL · $47K yearly rate · posted Dec 21
 
 **Closing in the next 14 days (7 jobs)**
 
@@ -12,14 +20,6 @@ Summer 2027 commercial real estate internships and other real estate internships
 - **Jan 9** · [Brokerage Summer 2027 Internship - Houston, TX](https://www.bellavego.com/jobs/jll-brokerage-summer-2027-internship-houston-tx-1dd6e8d?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-closing) · JLL · Houston, TX
 - **Jan 13** · [Multifamily Intern](https://www.bellavego.com/jobs/connecticut-housing-finance-authority-multifamily-intern-12fa631?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-closing) · Connecticut Housing Finance Authority · Rocky Hill, CT · $37K yearly rate
 - [More closing dates](#more-closing-dates)
-
-**Newest free jobs**
-
-- [Intern, Logistics](https://www.bellavego.com/jobs/brookfield-properties-intern-logistics-a316859?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Brookfield Properties · Los Angeles, Chicago, New York +2 · $52K yearly rate · posted Dec 26
-- [Summer Analyst - Senior Housing Asset Management](https://www.bellavego.com/jobs/healthpeak-summer-analyst-senior-housing-asset-management-74abfc6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Healthpeak · Irvine, CA · $62K yearly rate · posted Dec 21
-- [Capital Markets Intern](https://www.bellavego.com/jobs/grubb-properties-capital-markets-intern-cd6e9ca?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Grubb Properties · Charlotte, NC · posted Dec 21
-- [Originations Intern (Summer 2027)](https://www.bellavego.com/jobs/lincoln-avenue-communities-originations-intern-summer-2027-db4dbd5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Lincoln Avenue Communities · Santa Monica, CA · $52K yearly rate · posted Dec 21
-- [Real Estate Investment Intern](https://www.bellavego.com/jobs/outpost-real-estate-investment-intern-7f12ee0?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.top-free) · Outpost · Austin, TX · $42K yearly rate · posted Dec 21
 
 **Closest lists:** [Real Estate Internships and Entry-Level Jobs](https://github.com/bellavego/real-estate-internships-entry-level) · [Real Estate Finance Jobs](https://github.com/bellavego/real-estate-finance-jobs) · [Summer 2027 Finance Internships and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships)
 
