@@ -27,7 +27,7 @@ Summer 2027 commercial real estate internships and other real estate internships
 
 **Other lists.** Finance: [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships).
 
-**[Which real estate private equity internships are open now?](https://www.bellavego.com/answers/real-estate-private-equity-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.answer)** As of December 31, 2026, BellAveGo lists 24 internships on the investment side of real estate (acquisitions, investments and asset management), at 18 employers: 15 for summer 2027, 3 for summer 2028, 6 with no summer year that we found.
+**[Which real estate private equity internships are open now?](https://www.bellavego.com/answers/real-estate-private-equity-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.answer)** As of January 1, 2027, BellAveGo lists 24 internships on the investment side of real estate (acquisitions, investments and asset management), at 18 employers: 15 for summer 2027, 3 for summer 2028, 6 with no summer year that we found.
 
 ## More closing dates
 
