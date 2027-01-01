@@ -25,15 +25,9 @@ Summer 2027 commercial real estate internships and other real estate internships
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
-**[Which real estate private equity internships are open now?](https://www.bellavego.com/answers/real-estate-private-equity-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.answer)** As of December 31, 2026, BellAveGo lists 24 internships on the investment side of real estate (acquisitions, investments and asset management), at 18 employers: 15 for summer 2027, 3 for summer 2028, 6 with no summer year that we found.
-
-**104 open postings from 35 employers on our board** (81 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** JLL (15), PulteGroup (11), Bellwether Enterprise (5), BioMed Realty (5), Brookfield Properties (4), Hudson Pacific Properties (3). 57 postings state pay and 28 state a closing date.
-
 **Other lists.** Finance: [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-real-estate-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**[Which real estate private equity internships are open now?](https://www.bellavego.com/answers/real-estate-private-equity-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.answer)** As of December 31, 2026, BellAveGo lists 24 internships on the investment side of real estate (acquisitions, investments and asset management), at 18 employers: 15 for summer 2027, 3 for summer 2028, 6 with no summer year that we found.
 
 ## More closing dates
 
@@ -135,6 +129,14 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Lennar](https://www.bellavego.com/firms/lennar/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.firm) | [Land Acquisition Intern](https://www.bellavego.com/jobs/lennar-land-acquisition-intern-c8f9eb3?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.role) | See posting |  | Sep 11 | [Apply](https://www.bellavego.com/jobs/lennar-land-acquisition-intern-c8f9eb3?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.apply) |
 | [Lennar](https://www.bellavego.com/firms/lennar/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.firm) | [Land Development Intern](https://www.bellavego.com/jobs/lennar-land-development-intern-d71f666?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.role) | See posting |  | Sep 11 | [Apply](https://www.bellavego.com/jobs/lennar-land-development-intern-d71f666?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.apply) |
 | [EMBREY](https://www.bellavego.com/firms/embrey/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.firm) | [Summer 2027 Internship Program](https://www.bellavego.com/jobs/embrey-summer-2027-internship-program-b7f521a?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.role) | San Antonio, TX |  | Sep 1 | [Apply](https://www.bellavego.com/jobs/embrey-summer-2027-internship-program-b7f521a?utm_source=github&utm_medium=list&utm_campaign=summer-2027-real-estate-internships&utm_content=summer-2027-real-estate-internships.apply) |
+
+## This list in numbers
+
+**104 open postings from 35 employers on our board** (81 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** JLL (15), PulteGroup (11), Bellwether Enterprise (5), BioMed Realty (5), Brookfield Properties (4), Hudson Pacific Properties (3). 57 postings state pay and 28 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-real-estate-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
